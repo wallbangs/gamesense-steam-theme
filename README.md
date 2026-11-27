@@ -4,6 +4,10 @@ A GameSense-inspired theme for Steam on Windows. It uses charcoal panels, lime a
 
 **[Download the latest release](https://github.com/wallbangs/gamesense-steam-theme/releases/latest)**
 
+## Previews
+
+[View the screenshot album on Imgur](https://imgur.com/a/1X9ldcL)
+
 ## Install on Windows
 
 1. Install [Millennium for Steam](https://docs.steambrew.app/users/getting-started/installation).
@@ -12,11 +16,6 @@ A GameSense-inspired theme for Steam on Windows. It uses charcoal panels, lime a
 4. Open **Steam → Millennium → Themes**, select **GameSense Forum**, and restart Steam if prompted.
 
 To switch back, select Steam’s default theme in the same menu.
-
-<!--
-Once the screenshots are uploaded, add a Previews section here.
-Example: ![The themed Steam Store game page](screenshots/store.jpg)
--->
 
 ## What’s themed
 
