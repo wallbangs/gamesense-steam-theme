@@ -1,0 +1,28 @@
+@import url("./palette.css");
+
+:is(#MainNavMenuContainer .Menu, #QuickAccess-Menu, .s1FCUcjnu-HHPONgHERgk,
+    ._23IDiI-F_FxXotrgpY71r8, .xORFsMgm7hRe2qnwLQ8hR, .V0cr-SAnDhzAWmPZdrJQJ) {
+    --menu-background: var(--gs-panel) !important;
+    --gpBackground-DarkMedium: var(--gs-inset);
+    --gpBackground-DarkSoft: var(--gs-inset);
+    --gpBackground-LightSoft: var(--gs-panel);
+    background: var(--gs-panel) !important;
+    color: var(--gs-text);
+}
+
+:is(#MainNavMenuContainer .ActiveDot, .o4dc4YuFACmgE_eLORMo1 ._3Il1BD4p9lccpjISQKhR1X,
+    ._2b6L36XnXUqFHHkGE4_2mv ._3Il1BD4p9lccpjISQKhR1X,
+    ._2w9TpQwxU7vcwaAbf3KGv_ ._1uLVHdiiCg78BRnhqLxUID, ._1LoZDVq2hD-hg_cS_zzsYn .GxQrkK73sqQaaaEo_SOWi) {
+    background: var(--gs-lime) !important;
+}
+
+#MainNavMenuContainer .Menu .Item:is(.Active, :hover, :focus-visible, .gpfocus),
+:is(.o4dc4YuFACmgE_eLORMo1, ._2w9TpQwxU7vcwaAbf3KGv_, ._1LoZDVq2hD-hg_cS_zzsYn,
+    ._2b6L36XnXUqFHHkGE4_2mv):not(._1ohf4AlKV4zSfOZQpqEIEN):is(:hover, :focus-visible, .gpfocus,
+    ._1U3OjZG3cOt5OhO_lKAXI0, ._10bq5BppQ3fcLqTNXms8yA, ._3IthTupH9gjgI7mGBgfdDF),
+#QuickAccess-Menu :is(.Tab, .DialogButton):is(:focus-visible, .gpfocus, .Selected) {
+    background: var(--gs-selected) !important;
+    box-shadow: inset 2px 0 var(--gs-lime);
+    color: var(--gs-lime) !important;
+    mix-blend-mode: normal;
+}

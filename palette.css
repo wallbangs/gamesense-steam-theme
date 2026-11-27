@@ -1,0 +1,49 @@
+:root {
+    --gs-page: #151514;
+    --gs-inset: #1c1c1b;
+    --gs-panel: #252524;
+    --gs-header: #353534;
+    --gs-line: #353534;
+    --gs-edge: #50504d;
+    --gs-hover: #20201f;
+    --gs-selected: #33391f;
+    --gs-text: #d4d4d3;
+    --gs-muted: #a6a6a2;
+    --gs-lime: #95b806;
+    --gs-link: #60a0dc;
+    --gs-link-hover: #80d6ff;
+    --gs-marker: #95b806;
+    --gs-notice: #512b7d;
+    --gs-notice-border: #8543c5;
+    --gs-notice-text: #f0e3fa;
+    --gs-notice-ink: #d9b6ff;
+    --gs-ink: #191d0b;
+    --gs-font: Verdana, Helvetica, Arial, sans-serif;
+    --gs-spectrum: linear-gradient(90deg, #1e5799, #f300ff 50%, #e0ff00);
+
+    /* Valve's shared severity scales run from dark fills to light text. */
+    --color-red-1: #1c1424 !important;
+    --color-red-2: #25182f !important;
+    --color-red-3: #311a43 !important;
+    --color-red-4: #3d2056 !important;
+    --color-red-5: var(--gs-notice) !important;
+    --color-red-6: #66379a !important;
+    --color-red-7: var(--gs-notice-border) !important;
+    --color-red-8: #a164dc !important;
+    --color-red-9: #a66be1 !important;
+    --color-red-10: #b781ed !important;
+    --color-red-11: var(--gs-notice-ink) !important;
+    --color-red-12: var(--gs-notice-text) !important;
+    --color-tomato-1: var(--color-red-1) !important;
+    --color-tomato-2: var(--color-red-2) !important;
+    --color-tomato-3: var(--color-red-3) !important;
+    --color-tomato-4: var(--color-red-4) !important;
+    --color-tomato-5: var(--color-red-5) !important;
+    --color-tomato-6: var(--color-red-6) !important;
+    --color-tomato-7: var(--color-red-7) !important;
+    --color-tomato-8: var(--color-red-8) !important;
+    --color-tomato-9: var(--color-red-9) !important;
+    --color-tomato-10: var(--color-red-10) !important;
+    --color-tomato-11: var(--color-red-11) !important;
+    --color-tomato-12: var(--color-red-12) !important;
+}

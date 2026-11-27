@@ -1,0 +1,2060 @@
+@import url("./palette.css");
+
+/* The browser hook is shared by Steam's embedded web views. */
+body:has(#global_header, .responsive_page_template_content, .welcome_header_ctn, .v7menu) {
+    background-color: var(--gs-page) !important;
+    color: var(--gs-text);
+    font-family: var(--gs-font) !important;
+}
+
+body.responsive_page .responsive_page_template_content,
+body.v6 .page_content_ctn,
+#footer {
+    background-color: var(--gs-page) !important;
+}
+
+#global_header,
+.responsive_header {
+    background: var(--gs-spectrum) no-repeat top / 100% 2px, var(--gs-panel) !important;
+    box-shadow: inset 0 -1px var(--gs-line);
+}
+
+#global_header .supernav_container a,
+.responsive_header .responsive_menu_logo {
+    font-family: var(--gs-font);
+}
+
+#global_header .supernav_container a {
+    color: var(--gs-text);
+    font-size: 13px;
+}
+
+#global_header .supernav_container a:hover,
+#global_header .supernav_container a.active {
+    color: var(--gs-lime);
+}
+
+.responsive_page_menu_ctn,
+.supernav_content,
+#global_action_menu {
+    background: var(--gs-panel) !important;
+}
+
+.responsive_page_template_content :is(a, .forum_topic_name, .forum_topic_lastpost) {
+    color: var(--gs-link);
+}
+
+.responsive_page_template_content :is(a, .forum_topic_name):hover {
+    color: var(--gs-link-hover);
+}
+
+.responsive_page_template_content :is(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid var(--gs-lime);
+    outline-offset: -2px;
+}
+
+/* Profile setup and community home have separate Steam page backgrounds. */
+body:has(.welcome_header_ctn),
+body:has(.community_home_header),
+body:has(.discussions_page) {
+    background: var(--gs-page) !important;
+}
+
+:is(.welcome_header_ctn, .community_home_header_bg, .community_home_header, .discussions_header, .discussions_tab_contents) {
+    background: var(--gs-page) !important;
+    font-family: var(--gs-font) !important;
+}
+
+.welcome_header_ctn {
+    box-sizing: border-box;
+    height: auto !important;
+    padding: 14px 16px 0 !important;
+}
+
+.welcome_header_ctn .welcome_header {
+    box-sizing: border-box;
+    width: min(100%, 948px);
+    padding: 12px 16px;
+    background: var(--gs-header);
+    border: 1px solid var(--gs-line);
+    border-bottom: 2px solid var(--gs-lime);
+    border-radius: 4px 4px 0 0;
+}
+
+.welcome_header #hello {
+    margin: 0 0 3px;
+    color: var(--gs-text);
+    font: 700 18px/1.4 var(--gs-font);
+}
+
+.welcome_header #subHead {
+    margin: 0;
+    color: var(--gs-muted);
+    font: 400 12px/1.5 var(--gs-font);
+}
+
+body:has(.welcome_header_ctn) .full {
+    box-sizing: border-box;
+    width: min(calc(100% - 32px), 948px);
+    padding: 0;
+    height: auto;
+    font-family: var(--gs-font);
+}
+
+body:has(.welcome_header_ctn) :is(#description, #rightTextContainer) {
+    box-sizing: border-box;
+    margin-top: 10px;
+    padding: 14px 16px;
+    background: var(--gs-panel);
+    border: 1px solid var(--gs-line);
+    border-radius: 2px;
+    box-shadow: none;
+}
+
+body:has(.welcome_header_ctn) #description {
+    width: 64%;
+}
+
+body:has(.welcome_header_ctn) #rightTextContainer {
+    width: 35%;
+}
+
+body:has(.welcome_header_ctn) #info {
+    margin: 0;
+}
+
+body:has(.welcome_header_ctn) :is(#description, #rightTextContainer) :is(h1, h2) {
+    color: var(--gs-link);
+    font: 700 12px/1.45 var(--gs-font);
+}
+
+body:has(.welcome_header_ctn) :is(#description, #rightTextContainer) :is(p, ul) {
+    color: var(--gs-text);
+    font: 400 11px/1.55 var(--gs-font);
+}
+
+body:has(.welcome_header_ctn) .Info_break {
+    margin-inline: 0;
+    background: var(--gs-line);
+}
+
+body:has(.welcome_header_ctn) #btn a > span {
+    background: var(--gs-lime);
+    color: var(--gs-ink);
+    border-radius: 2px;
+    text-shadow: none;
+}
+
+@media (max-width: 910px) {
+    body:has(.welcome_header_ctn) :is(#description, #rightTextContainer) {
+        width: 100%;
+    }
+}
+
+:is(.community_home_search_box, .community_home_app_shortcuts, .community_home_login_content,
+    .appHubShortcut, .apphub_Card, .apphub_CardContentMain, .apphub_CardContentAuthorBlock,
+    .profile_content_inner, .profile_rightcol, .profile_recentgame, .profile_leftcol_header,
+    .profile_comment_area, .profile_customization) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text);
+    border-radius: 2px !important;
+}
+
+:is(.community_home_tabs, .community_home_app_shortcuts_list_header, .community_home_search_title,
+    .apphub_sectionTabs, .profile_customization_header, .discussion_primary_header) {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+    box-shadow: inset 0 -2px var(--gs-lime);
+    font-family: var(--gs-font);
+}
+
+:is(.community_home_title, .community_home_subtitle, .apphub_AppName, .profile_header_summary) {
+    color: var(--gs-text) !important;
+    font-family: var(--gs-font);
+}
+
+.apphub_sectionTab.active {
+    color: var(--gs-lime) !important;
+    border-color: var(--gs-lime) !important;
+}
+
+:is(.apphub_background, .apphub_HeaderBottomBG_ctn, .apphub_HeaderBottomBG, .apphub_HeaderBottomBG_blur) {
+    background: var(--gs-page) !important;
+}
+
+:is(.community_home_search_box, .discussionSearchTextContainer) input {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+}
+
+/* Community discussion index, subforums and threads */
+:is(.forum_list, .forum_topic_listing, .forum_op, .forum_subforums, .forum_newtopic_header, .forum_search, .discussionSearchText,
+    .steam_discussions_intro, .discussion_tab_content_area, .discussions_forumlist_content) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text) !important;
+}
+
+:is(.forum_list_header, .forum_header, .forum_list .forum_list_sections, .discussions_forumlist_header,
+    .forum_topic_listing_header, .forum_subforums_header, .forum_subforum_header,
+    .forum_op .forum_op_header, .forum_paging) {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+    box-shadow: inset 0 -1px var(--gs-lime);
+    font: 700 11px/1.4 var(--gs-font);
+}
+
+:is(.forum_row, .forum_topic, .forum_subforum, .commentthread_comment, .discussions_forum_row) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text);
+    border: 0;
+    border-radius: 0 !important;
+    box-shadow: inset 0 -1px var(--gs-line);
+    font-family: var(--gs-font);
+}
+
+:is(.forum_row, .forum_topic, .forum_subforum, .discussions_forum_row):hover {
+    background: var(--gs-hover) !important;
+}
+
+.forum_topic .forum_topic_name {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+:is(.forum_topic .forum_topic_lastpost, .discussions_forumlist_lastpost) {
+    border-inline-start: 1px solid var(--gs-line);
+    padding-inline-start: 6px;
+    font-size: 10px;
+}
+
+:is(.forum_topic .forum_topic_author, .forum_topic .forum_topic_reply_count,
+    .forum_paging_summary, .commentthread_comment_timestamp) {
+    color: var(--gs-muted) !important;
+}
+
+:is(.forum_topic.pinned, .forum_subforum.active, .forum_subforum.selected) {
+    box-shadow: inset 2px 0 var(--gs-lime), inset 0 -1px var(--gs-line);
+}
+
+.forum_op :is(.topic, .forum_op_author, .content),
+.commentthread_comment_text {
+    color: var(--gs-text);
+    font-family: var(--gs-font);
+}
+
+/* Store panels retain native artwork, trailers and layout. */
+#store_header :is(.store_nav, .store_nav_bg, .store_nav_bg_inner),
+:is([data-featuretarget="store-menu-v7"], .home_page_content .store_main_capsule .info),
+:is(.game_page_background .glance_ctn, .game_page_background .rightcol .block,
+    .game_page_background .game_area_purchase_game, .game_page_background .game_area_description) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text);
+    border-radius: 2px !important;
+}
+
+:is(#store_header .store_nav, [data-featuretarget="store-menu-v7"]) {
+    box-shadow: inset 0 -1px var(--gs-lime);
+}
+
+#store_header .store_nav a {
+    color: var(--gs-text);
+    font-family: var(--gs-font);
+}
+
+#store_header .store_nav .tab:hover {
+    background: var(--gs-hover);
+}
+
+.game_page_background :is(.game_area_description h2, .rightcol .block_header) {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+    border-bottom: 1px solid var(--gs-lime);
+    padding: 5px 8px;
+    font-family: var(--gs-font);
+    text-transform: none;
+}
+
+/* The Store uses the same gallery and details columns across app pages. */
+@media (min-width: 911px) {
+    html:not(.GamepadMode) .widestore #game_highlights {
+        background: none;
+        backdrop-filter: none;
+    }
+
+    html:not(.GamepadMode) .widestore #game_highlights > .rightcol {
+        width: clamp(292px, 31.25%, 375px);
+        min-width: 0;
+        margin-inline-start: clamp(20px, 2.5vw, 32px);
+    }
+
+    html:not(.GamepadMode) .widestore #game_highlights .game_header_image_full {
+        width: 100%;
+        height: auto;
+    }
+
+    html:not(.GamepadMode) .widestore #game_highlights .summary.column {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    html:not(.GamepadMode) .widestore #game_highlights .highlight_overflow {
+        margin-inline-end: 0;
+    }
+
+    html:not(.GamepadMode) body.app:not(.widestore) #game_highlights .highlight_overflow {
+        margin-inline-end: 24px;
+    }
+}
+
+#game_highlights :is(.highlight_ctn, .highlight_overflow, .gamehighlight_desktopcarousel) {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.game_page_background .glance_ctn :is(.glance_mid_ctn, .glance_tags_ctn, .game_description_snippet) {
+    box-sizing: border-box;
+    padding-inline: 14px;
+}
+
+.game_page_background .glance_ctn .glance_mid_ctn .game_description_snippet {
+    padding-inline: 0;
+}
+
+.game_page_background .highlight_ctn .slider_ctn :is(.slider_left, .slider_right, .handle) {
+    background: var(--gs-header) !important;
+    color: var(--gs-text);
+}
+
+.game_page_background .game_area_description :is(h3, h4) {
+    color: var(--gs-text) !important;
+}
+
+.game_page_background :is(.game_page_autocollapse_fade, .shared_autocollapse_fade) {
+    background: linear-gradient(to bottom, transparent, var(--gs-panel) 80%) !important;
+}
+
+.game_page_background :is(.game_page_autocollapse_readmore, .shared_autocollapse_readmore,
+    .game_purchase_options_editions_header_compare_button) {
+    background: var(--gs-header) !important;
+    border: 1px solid var(--gs-edge);
+    border-radius: 2px;
+    color: var(--gs-text) !important;
+}
+
+.game_page_background :is(.game_page_autocollapse_readmore, .shared_autocollapse_readmore,
+    .game_purchase_options_editions_header_compare_button):is(:hover, :focus-visible) {
+    color: var(--gs-lime) !important;
+    border-color: var(--gs-lime);
+}
+
+.game_page_background .game_purchase_options_editions_header {
+    background-image: none !important;
+    border-bottom: 1px solid var(--gs-lime);
+}
+
+:is(.game_page_background .game_purchase_action, .forum_newtopic_header)
+    :is(.btn_green_steamui, .btn_green_white_innerfade, .btnv6_green_white_innerfade):not(.btn_disabled, [aria-disabled="true"]),
+:is(.game_page_background .game_purchase_action, .forum_newtopic_header)
+    :is(.btn_green_steamui, .btn_green_white_innerfade, .btnv6_green_white_innerfade):not(.btn_disabled, [aria-disabled="true"]) > span {
+    background: var(--gs-lime) !important;
+    color: var(--gs-ink) !important;
+    border-radius: 2px;
+    text-shadow: none;
+}
+
+.game_page_background .game_purchase_action
+    :is(.btn_green_steamui, .btn_green_white_innerfade, .btnv6_green_white_innerfade):not(.btn_disabled, [aria-disabled="true"]):is(:hover, :focus-visible),
+.game_page_background .game_purchase_action
+    :is(.btn_green_steamui, .btn_green_white_innerfade, .btnv6_green_white_innerfade):not(.btn_disabled, [aria-disabled="true"]):is(:hover, :focus-visible) > span {
+    background: color-mix(in srgb, var(--gs-lime) 85%, white) !important;
+    color: var(--gs-ink) !important;
+}
+
+.game_page_background :is(.game_purchase_action_bg, .discount_prices, .game_purchase_price) {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text);
+}
+
+.game_page_background .discount_pct {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+.newmodal:has(.game_purchase_options_editions_image_ctn) {
+    background: var(--gs-panel) !important;
+    border: 1px solid var(--gs-edge);
+    border-top-color: var(--gs-lime);
+    color: var(--gs-text);
+}
+
+.newmodal:has(.game_purchase_options_editions_image_ctn) :is(.newmodal_content, .newmodal_content_border) {
+    background: var(--gs-panel) !important;
+    border-image: none !important;
+}
+
+.newmodal:has(.game_purchase_options_editions_image_ctn) .newmodal_header {
+    background: var(--gs-header) !important;
+    color: var(--gs-text);
+}
+
+.game_purchase_options_editions_image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.related_items_ctn:has(.steam_curators_block),
+body:has(.game_page_background) :is(.steam_curators_block .no_curators_followed,
+    .review_box, .user_reviews_filter_options, .app_reviews_area .user_reviews_summary_row,
+    .app_reviews_area .reviews_summary) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text);
+}
+
+/* Steam loads the current customer review cards separately from the product page. */
+.app_reviews_area .lsFCe2D6yJo- {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text);
+}
+
+.related_items_ctn :is(.nKsKxQO2ePs-, .Y2-ks0gaz6E-, .-Lm9ctFXaxs-),
+.app_reviews_area :is(.PwTlk5b4Rh0-, ._3tTNLTWh51g-) {
+    background: var(--gs-header) !important;
+    color: var(--gs-text);
+    box-shadow: inset 0 0 0 1px var(--gs-line);
+}
+
+:is([data-featuretarget="creatorhome-carousel"], [data-featuretarget="storeitems-carousel"])
+    .Panel :is(.btnv6_grey_black, .btnv6_blue_hoverfade) {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+}
+
+:is([data-featuretarget="creatorhome-carousel"], [data-featuretarget="storeitems-carousel"])
+    .Panel :is(.btnv6_grey_black, .btnv6_blue_hoverfade):is(:hover, :focus-visible) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+body.app .game_area_dlc_row:is(.even, .odd, .ds_flagged) {
+    background: var(--gs-panel) !important;
+    border-bottom: 1px solid var(--gs-line);
+}
+
+body.app .game_area_dlc_row:is(.even, .odd, .ds_flagged):is(:hover, :focus-visible) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+.app_reviews_area .lsFCe2D6yJo- ._4rFF1L9jPC8- {
+    background: var(--gs-inset) !important;
+}
+
+.app_reviews_area .uCfEru-Rv30- .o79HbP6msR0- {
+    background: linear-gradient(to bottom, transparent, var(--gs-panel)) !important;
+}
+
+body:has(.game_page_background) .review_box :is(.vote_header, .view_more, .review_award) {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text);
+}
+
+body:has(.game_page_background) .review_box .view_more a {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+}
+
+body:has(.game_page_background) .review_box .view_more a:is(:hover, :focus-visible) {
+    color: var(--gs-lime) !important;
+}
+
+/* Store search and account pages */
+[data-featuretarget="store-menu-v7"] > div,
+[data-featuretarget="store-menu-v7"] :is(nav, [class*="MenuContainer"], [class*="MenuBar"], .XLbP8xOkCYw-) {
+    background: var(--gs-header) !important;
+    font-family: var(--gs-font);
+}
+
+.XLbP8xOkCYw- {
+    background: var(--gs-header) !important;
+    border-color: var(--gs-line) !important;
+    box-shadow: inset 0 -1px var(--gs-line) !important;
+}
+
+[data-featuretarget="store-menu-v7"] :is(input[type="text"], input[type="search"]) {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+    border-color: var(--gs-edge) !important;
+}
+
+[data-featuretarget="store-menu-v7"] :is(button, a) > svg {
+    color: var(--gs-lime);
+}
+
+[data-featuretarget="store-menu-v7"] :is(button[type="submit"], input + button, input + a) {
+    background: var(--gs-header) !important;
+    border-color: var(--gs-edge) !important;
+}
+
+[data-featuretarget="store-menu-v7"] :is(button, a):hover {
+    color: var(--gs-lime);
+}
+
+:is(body.account, body.account_preferences) .page_header_ctn {
+    background: var(--gs-page) !important;
+}
+
+:is(body.account, body.account_preferences) :is(.youraccount_pageheader, .pageheader) {
+    color: var(--gs-text) !important;
+    font: 700 18px/1.45 var(--gs-font) !important;
+}
+
+:is(body.account, body.account_preferences) .youraccount_steamid {
+    color: var(--gs-muted) !important;
+}
+
+:is(body.account, body.account_preferences) :is(.accountInfoBlock .block_content, .account_settings_container, .accountTable) {
+    background: var(--gs-panel) !important;
+    border: 1px solid var(--gs-line);
+    color: var(--gs-text) !important;
+    font: 400 11px/1.55 var(--gs-font);
+}
+
+:is(body.account, body.account_preferences) :is(.account_header_line, .accountTable > thead > tr, .account_table th) {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+    box-shadow: inset 0 -1px var(--gs-lime);
+    font: 700 12px/1.5 var(--gs-font) !important;
+    padding-block: 7px;
+}
+
+:is(body.account, body.account_preferences) .two_column .nav_item {
+    background: var(--gs-panel) !important;
+    color: var(--gs-link) !important;
+    border-inline-start: 0 !important;
+    box-shadow: inset 0 -1px var(--gs-line);
+    font: 700 11px/1.5 var(--gs-font);
+}
+
+:is(body.account, body.account_preferences) .two_column .nav_item:not(.active):hover {
+    background: var(--gs-hover) !important;
+    color: var(--gs-link-hover) !important;
+    text-decoration: underline;
+}
+
+:is(body.account, body.account_preferences) .two_column .nav_item.active {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text) !important;
+}
+
+:is(body.account, body.account_preferences) :is(.account_balance, .accountBalance, .account_balance .price) {
+    color: var(--gs-lime) !important;
+}
+
+/* Wallet and add-funds sections use the same forum panels as Account Details. */
+body:has(.addfunds_pageheader) .page_header_ctn {
+    background: var(--gs-page) !important;
+}
+
+body:has(.addfunds_pageheader) :is(.addfunds_area_purchase_game, .addfunds_accountBalance, .addfunds_cafe_selection) {
+    background: var(--gs-panel) !important;
+    border: 1px solid var(--gs-line);
+    color: var(--gs-text) !important;
+    border-radius: 2px;
+}
+
+:is(.addfunds_pageheader, .addfunds_area_purchase_game h1) {
+    color: var(--gs-text) !important;
+    font: 700 15px/1.5 var(--gs-font) !important;
+}
+
+body:has(.addfunds_pageheader) .breadcrumbs .addfunds_pageheader {
+    color: var(--gs-link) !important;
+    font: 400 11px/1.5 var(--gs-font) !important;
+}
+
+.addfunds_area_purchase_game .game_purchase_action_bg {
+    background: var(--gs-inset) !important;
+}
+
+.addfunds_area_purchase_game :is(.btn_green_white_innerfade, .btnv6_green_white_innerfade) > span {
+    background: var(--gs-lime) !important;
+    color: var(--gs-ink) !important;
+    text-shadow: none;
+}
+
+.addfunds_accountBalance .block_content a {
+    background: var(--gs-inset) !important;
+    color: var(--gs-link) !important;
+    border-color: var(--gs-line) !important;
+}
+
+.addfunds_accountBalance .block_content a:hover {
+    color: var(--gs-link-hover) !important;
+    text-decoration: underline;
+}
+
+:is(.redeem_wallet_code_form, .registerkey_form, .redeem_wallet_conversion_box) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line) !important;
+    box-shadow: none !important;
+}
+
+/* Friends pages, including the add-by-code and Quick Invite forms. */
+.friends_header_bg {
+    background: var(--gs-panel) !important;
+    border: 1px solid var(--gs-line);
+    border-bottom-color: var(--gs-lime);
+    border-radius: 3px 3px 0 0;
+    box-sizing: border-box;
+    height: auto !important;
+    margin-block-end: 14px;
+}
+
+.friends_header_bg .friends_header_ctn {
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+    min-width: 0;
+    padding: 14px 16px;
+}
+
+.friends_header_bg :is(.friends_header_name, .friends_header_link) {
+    padding: 0;
+}
+
+.friends_header_name {
+    color: var(--gs-text) !important;
+    font: 700 18px/1.5 var(--gs-font) !important;
+}
+
+.friends_container {
+    font: 400 12px/1.5 var(--gs-font);
+    gap: 12px;
+    margin-inline: 0;
+}
+
+.friends_container .friends_nav {
+    background: var(--gs-panel);
+    border: 1px solid var(--gs-line);
+    border-radius: 3px;
+    align-self: flex-start;
+    margin: 0;
+}
+
+.friends_container .friends_nav .hr {
+    margin-block: 0;
+    border: 0;
+    height: 0;
+}
+
+.friends_container .friends_nav h4 {
+    margin: 0;
+}
+
+.friends_container .friends_content {
+    min-width: 0;
+    margin-block-start: 0;
+}
+
+@media (max-width: 760px) {
+    .friends_container .friends_nav {
+        align-self: stretch;
+        min-width: 0;
+    }
+}
+
+.friends_container :is(.profile_friends.title_bar, .profile_groups.title_bar, .friends_nav h4) {
+    background: var(--gs-header) !important;
+    border-bottom: 1px solid var(--gs-lime);
+    color: var(--gs-text) !important;
+    text-transform: none;
+    padding: 7px 10px;
+}
+
+.friends_container :is(.profile_friends.title, .profile_groups.title) {
+    color: var(--gs-text) !important;
+    font: 700 11px/1.5 var(--gs-font) !important;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+.friends_container .friends_nav a:hover {
+    background: var(--gs-hover);
+    text-decoration: underline;
+}
+
+.friends_container .friends_nav > a.active {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text) !important;
+    font-weight: 700;
+}
+
+.friends_container :is(.friends_content, .invite_section_ctn, .profile_friends.responsive_friendblocks) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line);
+    color: var(--gs-text);
+}
+
+.friends_container .invite_section_ctn .header_row {
+    color: var(--gs-link);
+    font: 700 12px/1.5 var(--gs-font);
+}
+
+.friends_container :is(.friends_search_text_box, .groups_search_text_box, .invite_section_ctn input[type="text"]) {
+    background-color: var(--gs-inset) !important;
+    border: 1px solid var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+    box-shadow: none !important;
+}
+
+/* Community index filters and search fields */
+:is(.community_home_search_apps, .community_home_search_players, .discussionSearchTextContainer),
+.community_home_sort_buttons :is(a, button, .btn_blue_white_innerfade, .btn_grey_white_innerfade) {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+    border: 1px solid var(--gs-edge) !important;
+    border-radius: 2px !important;
+    box-shadow: none !important;
+}
+
+/* Community group pages, including Overview, Members, Events, and Comments. */
+.grouppage_header {
+    background-color: var(--gs-panel);
+}
+
+.grouppage_membertiles_overlay {
+    background: rgb(21 21 20 / 64%) !important;
+}
+
+.grouppage_header :is(.grouppage_header_label, .grouppage_header_name, .grouppage_resp_title) {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text);
+}
+
+.group_tabs .responsive_hidden {
+    border-bottom: 1px solid var(--gs-lime) !important;
+}
+
+.group_tabs .group_tab {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+}
+
+.group_tabs .group_tab:is(:hover, :focus-visible) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+.group_tabs .group_tab.active {
+    background: var(--gs-header) !important;
+    box-shadow: inset 0 -2px var(--gs-lime);
+}
+
+.group_tabs .group_tab.active > span {
+    color: var(--gs-lime);
+}
+
+.group_tabs select {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+}
+
+.group_tabs .responsive_tab_baseline {
+    background: var(--gs-lime) !important;
+}
+
+.grouppage_content_area.blue_background {
+    background: var(--gs-page) !important;
+}
+
+.grouppage_content_area :is(.group_content, .rightbox, .group_paging, .member_block) {
+    background: var(--gs-panel) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-line);
+}
+
+.grouppage_content_area .group_content_rule {
+    background: none !important;
+}
+
+.grouppage_content_area :is(.group_content_header, .rightbox_content_header, .commentthread_header) {
+    background: var(--gs-header) !important;
+    border-bottom: 1px solid var(--gs-lime);
+    color: var(--gs-text) !important;
+    font: 700 11px/1.5 var(--gs-font);
+    padding: 6px 9px;
+}
+
+.grouppage_content_area :is(.formatted_group_summary, .member_sectionheader) {
+    padding-inline: 9px;
+}
+
+.grouppage_content_area .rightbox .rule {
+    background: var(--gs-line) !important;
+    border: 0;
+}
+
+.grouppage_content_area :is(.group_associated_game, .joinchat_bg, .joinchat_membercount, #searchKey) {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+}
+
+.grouppage_content_area .joinchat_button {
+    background: var(--gs-lime) !important;
+    border-radius: 2px;
+    color: var(--gs-ink) !important;
+}
+
+.grouppage_content_area .joinchat_bg:hover .joinchat_button {
+    filter: brightness(1.12);
+}
+
+body:has(.grouppage_header) :is(.grouppage_join_area, .grouppage_content_area .search_controls) .btn_green_white_innerfade {
+    background: var(--gs-lime) !important;
+    color: var(--gs-ink) !important;
+}
+
+body:has(.grouppage_header) :is(.grouppage_join_area, .grouppage_content_area .search_controls) .btn_green_white_innerfade > span {
+    background: transparent !important;
+    color: inherit !important;
+}
+
+.grouppage_content_area :is(.member_block:hover, .member_block .rank_icon) {
+    background: var(--gs-header) !important;
+}
+
+.grouppage_content_area .member_block_content.offline {
+    color: var(--gs-muted);
+}
+
+.grouppage_content_area .member_block_content.online,
+.grouppage_content_area .member_block_content.online a {
+    color: var(--gs-lime) !important;
+}
+
+#DiscussionSearchForm .discussionSearchTextContainer::before {
+    background: var(--gs-header) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-edge);
+    border-radius: 0 2px 2px 0;
+}
+
+#DiscussionSearchForm .discussionSearchTextContainer:focus-within::before {
+    background: var(--gs-selected) !important;
+}
+
+#DiscussionSearchForm .discussionSearchText::placeholder {
+    color: var(--gs-muted);
+}
+
+#DiscussionSearchForm .discussionSearchTextSubmitImg {
+    filter: grayscale(1) !important;
+}
+
+#DiscussionSearchForm .discussionSearchTextSubmitImg:hover {
+    filter: grayscale(1) brightness(1.3) !important;
+}
+
+body:has(.grouppage_header, .group_tabs) .rightbox :is(.btn_grey_white_innerfade, .btn_darkblue_white_innerfade) {
+    background: var(--gs-header) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-edge);
+    color: var(--gs-text) !important;
+}
+
+body:has(.grouppage_header, .group_tabs) .rightbox :is(.btn_grey_white_innerfade, .btn_darkblue_white_innerfade):hover {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+body:has(.grouppage_header, .group_tabs) .rightbox :is(.btn_grey_white_innerfade, .btn_darkblue_white_innerfade) > span {
+    background: transparent !important;
+    color: inherit !important;
+}
+
+/* Steam reuses this report form across Community pages. */
+:is(#reportAbuseModal, .newmodal:has(#reportAbuseModalContents)) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text) !important;
+    border: 1px solid var(--gs-edge);
+    border-radius: 3px;
+}
+
+:is(#reportAbuseModal h1, .newmodal:has(#reportAbuseModalContents) .newmodal_header) {
+    color: var(--gs-text);
+    font-family: var(--gs-font);
+}
+
+#reportAbuseModal .reportAbuseModalRule {
+    border-top-color: var(--gs-lime);
+}
+
+.newmodal:has(#reportAbuseModalContents) .newmodal_header {
+    border-bottom: 1px solid var(--gs-lime);
+}
+
+#reportAbuseModalContents .abuseDescriptionCtn {
+    background: var(--gs-inset);
+    border-color: var(--gs-edge);
+}
+
+#reportAbuseModalContents textarea {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+}
+
+#reportAbuseModalContents input[type="radio"] {
+    accent-color: var(--gs-lime);
+}
+
+#reportAbuseModalContents .btn_green_white_innerfade {
+    background: var(--gs-lime) !important;
+    color: var(--gs-ink) !important;
+}
+
+#reportAbuseModalContents .btn_green_white_innerfade > span {
+    background: transparent !important;
+    color: inherit !important;
+}
+
+/* Mini-profile hover cards share the same skin across Community pages. */
+.miniprofile_container {
+    isolation: isolate;
+    position: relative;
+    background: var(--gs-panel) !important;
+    border: 1px solid var(--gs-edge);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.miniprofile_container .miniprofile_detailssection {
+    background: var(--gs-panel) !important;
+    border-top: 1px solid var(--gs-lime);
+    color: var(--gs-text);
+}
+
+.miniprofile_container:has(.miniprofile_nameplatecontainer) .miniprofile_detailssection {
+    background: rgb(21 21 20 / 72%) !important;
+}
+
+/* Community error pages reuse the notification palette. */
+.error_ctn:has(> #BG_top):has(#message) {
+    background: var(--gs-notice) !important;
+    border: 1px solid var(--gs-notice-border);
+    border-radius: 3px;
+    color: var(--gs-notice-text);
+}
+
+.error_ctn :is(#BG_top, #BG_bottom) {
+    background: transparent !important;
+}
+
+.error_ctn #BG_top {
+    height: auto;
+    background: rgb(0 0 0 / 18%) !important;
+    border-bottom: 1px solid var(--gs-notice-border);
+    padding: 9px 12px;
+}
+
+.error_ctn :is(#BG_top h1, #BG_top h2, #message h1, #message h3, #message p, #message a) {
+    color: var(--gs-notice-text) !important;
+    font: 400 12px/1.6 var(--gs-font);
+}
+
+.error_ctn :is(#BG_top h1, #BG_top h2, #message h1) {
+    font-weight: 700;
+    padding: 0;
+}
+
+.error_ctn #message {
+    padding-block: 14px;
+}
+
+.error_ctn #message a {
+    text-decoration: underline;
+}
+
+.error_ctn #message .returnLink {
+    margin-top: 18px;
+}
+
+.community_home_sort_buttons :is(a, button, .btn_blue_white_innerfade, .btn_grey_white_innerfade) > span {
+    background: transparent !important;
+    color: var(--gs-text) !important;
+}
+
+.community_home_sort_buttons :is(a, button, .btn_blue_white_innerfade, .btn_grey_white_innerfade):hover > span {
+    color: var(--gs-lime) !important;
+}
+
+:is(.community_home_search_apps, .community_home_search_players) :is(input, button) {
+    background: transparent !important;
+}
+
+:is(.community_home_search_apps, .community_home_search_players) :is(button, svg),
+:is(.num_accounts_online, .num_accounts_online_text) {
+    color: var(--gs-lime) !important;
+}
+
+:is(.apphub_sectionTabsHR, .community_home_search_divider) {
+    background: var(--gs-line) !important;
+    border-color: var(--gs-line) !important;
+}
+
+.community_home_tabs .apphub_sectionTabs {
+    box-shadow: none;
+}
+
+.apphub_sectionTab {
+    opacity: 1;
+    font: 400 11px/1.5 var(--gs-font);
+}
+
+.apphub_sectionTab.active {
+    border-bottom-color: transparent !important;
+    color: var(--gs-text) !important;
+    font-weight: 700;
+}
+
+.apphub_sectionTab:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+:is(.community_home_sort_buttons, .community_home_sort_options) :is(.active, .selected, a:hover) {
+    color: var(--gs-lime) !important;
+}
+
+/* Steam Support's existing notice and product rows */
+body:has(.help_home_block, #wizard_contents) {
+    background: var(--gs-page) !important;
+}
+
+:is(.help_header, .help_intro_text, .help_section_text, .help_section_small_header) {
+    color: var(--gs-text) !important;
+    font-family: var(--gs-font) !important;
+}
+
+:is(.help_section_text, .help_section_small_header) {
+    background: var(--gs-header);
+    border-bottom: 1px solid var(--gs-lime);
+    padding: 7px 9px;
+    font-size: 11px !important;
+    font-weight: 700;
+    text-transform: none !important;
+}
+
+.help_wizard_button {
+    background-color: var(--gs-panel) !important;
+    border-color: var(--gs-line) !important;
+    border-radius: 2px;
+    color: var(--gs-text) !important;
+    font-family: var(--gs-font);
+}
+
+.help_home_block .help_section_text {
+    box-sizing: border-box;
+    max-width: 712px;
+}
+
+.help_wizard_button:not(.disabled, .nohover):hover {
+    background-color: var(--gs-hover) !important;
+    border-color: var(--gs-edge) !important;
+}
+
+:is(.help_search_support_input, .help_limiteduser_spend_ctn) {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    border-radius: 2px !important;
+    color: var(--gs-text) !important;
+}
+
+:is(.help_event_limiteduser, .help_vacorgameban_account) {
+    background: var(--gs-notice) !important;
+    border: 1px solid var(--gs-notice-border) !important;
+    border-radius: 2px;
+    color: var(--gs-notice-text) !important;
+}
+
+:is(.help_event_limiteduser, .help_vacorgameban_account) :is(a, p, strong, .help_vacorgameban_accountheader, .help_event_limiteduser_spend span) {
+    color: var(--gs-notice-text) !important;
+}
+
+:is(.help_event_limiteduser, .help_vacorgameban_account) a:hover {
+    text-decoration: underline;
+}
+
+.help_limiteduser_spend_progress_bar {
+    background: var(--gs-lime) !important;
+}
+
+/* Footer links stay blue while logo and social icon treatments use lime. */
+:is(#footer, .responsive_page_footer, [data-featuretarget*="footer" i]) svg {
+    color: var(--gs-lime);
+}
+
+:is(#footer, .responsive_page_footer, [data-featuretarget*="footer" i]) svg [fill]:not([fill="none"]) {
+    fill: var(--gs-lime);
+}
+
+:is(#footer, .responsive_page_footer, [data-featuretarget*="footer" i]) a:has(svg):hover svg {
+    filter: brightness(1.18);
+}
+
+body:has(#global_header, .responsive_page_template_content, .welcome_header_ctn, .v7menu) ::selection {
+    background: var(--gs-selected);
+    color: var(--gs-text);
+}
+
+/* Workshop and Community artwork viewer, including the embedded item page. */
+#modalContent.modal_frame {
+    background: var(--gs-panel) !important;
+    border: 1px solid var(--gs-edge) !important;
+    border-radius: 3px;
+}
+
+#modalContentTitleBar {
+    background: var(--gs-header) !important;
+    box-shadow: inset 0 -1px var(--gs-lime);
+}
+
+#modalContentTitleBarLink {
+    color: var(--gs-text) !important;
+    font-family: var(--gs-font);
+}
+
+:is(#modalContentFrameContainer, #modalMediaRightScroll, .mediaSidebar, .mediaSidebar .creatorsBlock2) {
+    background: var(--gs-panel) !important;
+    scrollbar-color: var(--gs-edge) var(--gs-panel);
+}
+
+.mediaSidebar :is(.mediaTitle, .modalFullItemLink) {
+    color: var(--gs-text) !important;
+    font-family: var(--gs-font);
+    font-style: normal;
+}
+
+.mediaSidebar :is(.commentthread_area, .creatorsBlock2, .modalTags) {
+    border-color: var(--gs-line) !important;
+}
+
+.mediaSidebar .modalFullItemLink:hover {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+/* Older Community pages use a compact footer above the client's bottom bar. */
+#footer.compact {
+    box-sizing: border-box;
+    border-top: 1px solid var(--gs-line);
+    color: var(--gs-muted);
+    padding: 10px 16px;
+}
+
+#footer.compact .footer_content {
+    width: min(100%, 1200px);
+    margin-inline: auto;
+}
+
+#footer.compact #footerText {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    align-items: baseline;
+    font: 400 11px/1.5 var(--gs-font);
+}
+
+:is(#footer.compact, .responsive_page_footer) a.responsive_optin_link {
+    background: var(--gs-inset) !important;
+    color: var(--gs-link) !important;
+    padding: 4px 8px;
+}
+
+/* Community profile subpages. */
+:is(.profile_small_header_bg, .profile_small_header_texture) {
+    background: transparent !important;
+}
+
+/* Profile actions, moderation notices, and full comment history. */
+.profile_header_actions .btn_profile_action {
+    background: var(--gs-header) !important;
+    border: 1px solid var(--gs-edge);
+    border-radius: 2px;
+    color: var(--gs-text) !important;
+}
+
+.profile_header_actions .btn_profile_action > span {
+    background: transparent !important;
+    color: inherit !important;
+    font: 400 11px/1.45 var(--gs-font);
+    padding: 5px 9px;
+}
+
+.profile_header_actions .btn_profile_action:is(:hover, :focus-visible) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+.profile_header_actions :is(#btn_add_friend, a[onclick*="AddFriend("], button[onclick*="AddFriend("], a[href*="/friends/add"]) {
+    background: var(--gs-lime) !important;
+    border-color: var(--gs-lime);
+    color: var(--gs-ink) !important;
+}
+
+.profile_header_actions :is(#btn_add_friend, a[onclick*="AddFriend("], button[onclick*="AddFriend("], a[href*="/friends/add"]):is(:hover, :focus-visible) {
+    background: var(--gs-lime) !important;
+    color: var(--gs-ink) !important;
+    filter: brightness(1.12);
+}
+
+#profile_action_dropdown {
+    background: var(--gs-panel) !important;
+    border: 1px solid var(--gs-edge) !important;
+    border-top-color: var(--gs-lime) !important;
+    border-radius: 2px;
+}
+
+#profile_action_dropdown :is(.popup_body, .popup_menu) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line) !important;
+}
+
+#profile_action_dropdown .popup_menu_item {
+    background: transparent !important;
+}
+
+#profile_action_dropdown :is(a, button).popup_menu_item:is(:hover, :focus-visible):not(.disabled, [aria-disabled="true"]) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+.profile_ban_status {
+    background: var(--gs-notice) !important;
+    border: 1px solid var(--gs-notice-border);
+    border-radius: 2px;
+    color: var(--gs-notice-text) !important;
+    font: 400 11px/1.6 var(--gs-font);
+    padding: 7px 9px;
+}
+
+.profile_ban_status :is(.profile_ban, .ban_status_header, a) {
+    color: var(--gs-notice-text) !important;
+}
+
+.profile_ban_status a {
+    text-decoration: underline;
+}
+
+.profile_comment_area .commentthread_allcommentslink {
+    background: var(--gs-lime) !important;
+    border-radius: 2px;
+    color: var(--gs-ink) !important;
+    display: inline-block;
+    padding: 2px 6px;
+}
+
+.profile_comment_area .commentthread_allcommentslink:is(:hover, :focus-visible) {
+    filter: brightness(1.12);
+}
+
+/* The full Comments page uses the legacy two-column shell with only one column. */
+.profile_subpage_column:has(.commentthread_area) :is(.profile_small_header_texture, #BG_bottom.maincontent) {
+    box-sizing: border-box;
+    width: min(100%, 948px);
+    margin-inline: auto;
+    border: 1px solid var(--gs-line);
+}
+
+.profile_subpage_column:has(.commentthread_area) .profile_small_header_texture {
+    background: var(--gs-panel) !important;
+    border-bottom-color: var(--gs-lime);
+    border-radius: 3px 3px 0 0;
+}
+
+.profile_subpage_column #BG_bottom.maincontent:has(.commentthread_area) {
+    background: var(--gs-panel) !important;
+    width: min(100%, 948px) !important;
+    padding: 10px;
+}
+
+.profile_subpage_column #BG_bottom.maincontent:has(.commentthread_area) .profile_leftcol {
+    float: none;
+    width: auto;
+    margin: 0;
+}
+
+.profile_subpage_column .commentthread_header {
+    background: var(--gs-header) !important;
+    border-color: var(--gs-lime) !important;
+    padding-inline: 8px;
+}
+
+.profile_subpage_column .commentthread_comment {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-line);
+}
+
+.profile_subpage_column .commentthread_paging .pagebtn {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+}
+
+.profile_subpage_column .commentthread_paging .pagebtn:is(:hover, :focus-visible):not(.disabled) {
+    color: var(--gs-lime) !important;
+}
+
+.profile_subpage_column .commentthread_paging .pagebtn.disabled {
+    opacity: .45;
+}
+
+.profile_small_header {
+    background: var(--gs-panel) !important;
+    border: 1px solid var(--gs-line);
+    border-bottom-color: var(--gs-lime);
+    border-radius: 3px 3px 0 0;
+    box-sizing: border-box;
+}
+
+:is(.profile_small_header, .profile_small_header_bg) :is(.playerAvatar, .profile_small_header_avatar) {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    box-shadow: none !important;
+}
+
+.profile_small_header :is(.profile_small_header_name, .profile_small_header_additional) {
+    color: var(--gs-text) !important;
+    font-family: var(--gs-font);
+}
+
+body:has(.profile_small_header) :is(input[type="radio"], input[type="checkbox"]) {
+    accent-color: var(--gs-lime);
+}
+
+:is(#BG_top_sharedfiles, .sharedfiles_tabs, .badge_title_rule, .games_list_tabs_ctn) {
+    background: var(--gs-header) !important;
+    border-bottom: 1px solid var(--gs-lime) !important;
+}
+
+:is(.tabOn, .games_list_tab.active) {
+    color: var(--gs-text) !important;
+    text-decoration-color: var(--gs-lime) !important;
+    border-color: var(--gs-lime) !important;
+}
+
+:is(.sharedfiles_filterselect_options, #sharedfiles_filterselect_app_filterable, #sharedfiles_filterselect_app_filter,
+    .badge_row, .badge_row_inner, .badge_card_set_section, .badge_task_tooltip, .badge_craft_block,
+    .profile_xp_block, #tabcontent_inventory, .inventory_menu, #contextselect_trigger, #inventory_more_dselect_container) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line);
+    box-shadow: none;
+}
+
+:is(#sharedfiles_filterselect_app_filterable input, .games_list_tab, .card_drop_info_progress_bar, .profile_xp_block .friendPlayerLevel) {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge);
+}
+
+body:has(.profile_small_header) :is(.btn_blue_white_innerfade, .btnv6_blue_hoverfade, .badge_craft_button, .games_list_tab):hover {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+/* Store cards, tooltips, game controls, and both versions of Store search. */
+:is(.store_main_capsule .info, #global_hover :is(.hover_box, .game_hover_box), .search_result_row, .queue_actions_ctn, .queueActionsCtn,
+    .explore_rightcol_box, .discovery_queue_customize_ctn, .discovery_queue_app, .wishlist_row, .wishlist_empty) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line);
+    box-shadow: none;
+}
+
+#global_hover .hover_arrow_left {
+    background: var(--gs-panel) !important;
+    clip-path: polygon(100% 0, 100% 100%, 0 50%);
+}
+
+#global_hover .hover_arrow_right {
+    background: var(--gs-panel) !important;
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+:is(#global_hover :is(.hover_review_summary, .hover_details_block, .hover_details_block_full, .hover_tag, .hover_tag_row .app_tag),
+    .store_main_capsule .info .reason,
+    .game_page_background .app_tag, .game_page_background .game_area_details_specs, .game_page_background .game_area_details_specs_ctn .label) {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+}
+
+/* The modern Store capsule popover is shared by recommendations and other shelves. */
+.PFP2RDjCi0w- {
+    background: var(--gs-inset) !important;
+    box-shadow: 0 6px 18px #000b !important;
+    outline: 1px solid var(--gs-edge);
+}
+
+.PFP2RDjCi0w- .uN9-XHR7odQ- {
+    background: var(--gs-panel) !important;
+    backdrop-filter: none !important;
+    box-shadow: inset 0 1px var(--gs-line);
+    color: var(--gs-text);
+}
+
+.PFP2RDjCi0w- .uN9-XHR7odQ- :is(.io6uTUtzW-A-, .X9907eDQcow-, ._8UjVVV-S-j8-) {
+    color: var(--gs-text) !important;
+}
+
+.PFP2RDjCi0w- .uN9-XHR7odQ- :is(.aRGldfNGEPM-, .aRGldfNGEPM- svg,
+    .ZBPprMOYoMs-, .S8JsHzHuIMA-, ._3C-jnxRevMo-) {
+    color: var(--gs-muted) !important;
+    fill: currentColor;
+    opacity: 1;
+}
+
+.PFP2RDjCi0w- .uN9-XHR7odQ- .mW8gl4NPYGg- {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+}
+
+.PFP2RDjCi0w- .KoUJweWUwjY- {
+    background: var(--gs-header) !important;
+    color: var(--gs-lime) !important;
+}
+
+.PFP2RDjCi0w- .KoUJweWUwjY-:is(:hover, :focus-within) {
+    background: var(--gs-selected) !important;
+}
+
+.game_page_background .game_area_details_specs_ctn :is(a, .label):hover,
+.game_page_background .app_tag:hover {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+:is(.game_page_background, .search_page, .home_page_content, body:has(.profile_small_header), body:has(.discovery_queue_customize_ctn))
+    :is(.btnv6_blue_hoverfade, .btn_blue_white_innerfade, .btnv6_lightblue_blue):not(.btn_disabled, .disabled),
+.home_gift_card_link {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-edge);
+}
+
+:is(.game_page_background, .search_page, .home_page_content, body:has(.profile_small_header), body:has(.discovery_queue_customize_ctn))
+    :is(.btnv6_blue_hoverfade, .btn_blue_white_innerfade, .btnv6_lightblue_blue):not(.btn_disabled, .disabled) > span {
+    background: transparent !important;
+    color: inherit !important;
+}
+
+:is(.game_page_background, .search_page, .home_page_content, body:has(.profile_small_header), body:has(.discovery_queue_customize_ctn))
+    :is(.btnv6_blue_hoverfade, .btn_blue_white_innerfade, .btnv6_lightblue_blue):not(.btn_disabled, .disabled):is(:hover, :focus-visible),
+.home_gift_card_link:is(:hover, :focus-visible) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+.home_gift_card_link:hover {
+    box-shadow: inset 0 0 0 1px var(--gs-lime);
+}
+
+/* Featured storefront chrome and decorative effects. */
+.home_page_content .carousel_container .arrow {
+    background: transparent !important;
+    transition: none !important;
+}
+
+.home_page_content :is(.carousel_container .arrow > div, .carousel_thumbs > div) {
+    background-color: var(--gs-header) !important;
+    box-shadow: none !important;
+    transition: background-color 120ms ease-out !important;
+}
+
+.home_page_content :is(.carousel_container .arrow:hover > div, .carousel_thumbs > div:hover) {
+    background-color: var(--gs-selected) !important;
+}
+
+.home_page_content .carousel_thumbs > div.focus {
+    background-color: var(--gs-lime) !important;
+}
+
+.home_page_content .store_main_capsule .info {
+    box-shadow: inset 0 0 0 1px var(--gs-line);
+}
+
+.home_page_content .main_cluster_content .cluster_maincap_fill {
+    background: var(--gs-inset) !important;
+}
+
+.home_page_content .cluster_maincap_fill .cluster_maincap_fill_bg,
+.home_page_content .screenshot_carousel .background_img {
+    display: none;
+}
+
+.home_page_content .content_hub_carousel_ctn .season_sale_feature_event_capsule img {
+    filter: none !important;
+    transition: none !important;
+}
+
+.home_page_content .content_hub_carousel_ctn .season_sale_feature_event_capsule:hover img {
+    opacity: .85;
+}
+
+html:not(.rn_mobile_app) .StoreMenuLoadingPlaceholder .PlaceholderInner {
+    background: var(--gs-header) !important;
+    backdrop-filter: none !important;
+    box-shadow: inset 0 -1px var(--gs-line) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home_page_content :is(.carousel_container .arrow > div, .carousel_thumbs > div) {
+        transition: none !important;
+    }
+}
+
+:is(.game_page_background, .search_page) :is(.search_result_row, .search_filter_suggest):hover {
+    background: var(--gs-hover) !important;
+    border-color: var(--gs-lime) !important;
+}
+
+:is(.search_page .search_collapse_block, .search_page .search_pagination, .wishlist_header, .wishlist_filter_options,
+    .wishlist_advanced_options, .wishlist_optselect, #search_suggestion_contents, .popup_body.search_v2, .EGZnhUAocxE-, [id^="searchSuggestions_"]) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text) !important;
+    border-color: var(--gs-edge) !important;
+}
+
+:is(#search_suggestion_contents, .popup_body.search_v2, [id^="searchSuggestions_"]) :is(a, [role="option"]) {
+    background: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+    border-radius: 2px;
+}
+
+:is(#search_suggestion_contents, .popup_body.search_v2, [id^="searchSuggestions_"]) :is(a, [role="option"]):is(:hover, :focus-visible, [aria-selected="true"]) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+/* Steam's newer Store pages are rendered outside the legacy Store wrapper. */
+body.r0DFA3TwTH8-,
+.SteamChartsShell,
+body.events_hub,
+body.rewards {
+    background: var(--gs-page) !important;
+    color: var(--gs-text);
+    accent-color: var(--gs-lime);
+    scrollbar-color: var(--gs-edge) var(--gs-page);
+}
+
+/* Server-rendered Store navigation used by Wishlist, Charts, and Personal Calendar. */
+body.r0DFA3TwTH8- :is(.WCG-2-OYepA-, ._1T0orHOy3Sc-, ._9FBQzVV7laY-, .fqnYTxNXL9w-) {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+    box-shadow: none !important;
+}
+
+body.r0DFA3TwTH8- ._5fxF1NcznNc- :is(.-hkvZFcHSmg-, .S-0LcpbLAf8-) {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+}
+
+body.r0DFA3TwTH8- ._5fxF1NcznNc- .S-0LcpbLAf8-:focus-visible {
+    outline: 1px solid var(--gs-lime);
+    outline-offset: -1px;
+}
+
+body.r0DFA3TwTH8- :is(.et-RRc3JMu8-, .IG5AcX8yPdI-) {
+    background: transparent !important;
+    color: var(--gs-lime) !important;
+}
+
+body.r0DFA3TwTH8- .et-RRc3JMu8-:is(:hover, :focus-visible) {
+    background: var(--gs-selected) !important;
+}
+
+/* Signed-in Personal Calendar and its shared filter controls. */
+.-eI1hK-YHzA- {
+    background: var(--gs-page) !important;
+    font-family: var(--gs-font);
+}
+
+.-eI1hK-YHzA- .MYcXixJRjdQ- .qzIo473CVnk- {
+    color: var(--gs-text);
+    font-size: clamp(24px, 3.2vw, 40px);
+    letter-spacing: normal;
+}
+
+.-eI1hK-YHzA- :is(.ag682w7MuHY-, .NCPaSb4YV1I-, .YDbM2mt-zLA-) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line);
+}
+
+.-eI1hK-YHzA- .u-4NX5LxvFE- {
+    background: var(--gs-header);
+    box-shadow: inset 0 -1px var(--gs-lime);
+    font: 700 13px/1.45 var(--gs-font) !important;
+    padding: 6px 8px;
+}
+
+.-eI1hK-YHzA- .mNU4nhHun4w- {
+    --color-dull-6: var(--gs-inset);
+    --color-dull-8: var(--gs-header);
+    --color-dull-9: var(--gs-selected);
+    --color-accent-8: var(--gs-lime);
+}
+
+.-eI1hK-YHzA- .mNU4nhHun4w- .EVNlC9c2y-U- {
+    background: var(--gs-lime) !important;
+}
+
+.-eI1hK-YHzA- .mNU4nhHun4w- .L5RG2a-Ajh8-[data-selected="true"] {
+    color: var(--gs-ink) !important;
+}
+
+.-eI1hK-YHzA- .mNU4nhHun4w- :is(input, .KDP8ul6OEiY-) {
+    background: var(--gs-inset);
+    border: 1px solid var(--gs-edge);
+}
+
+.-eI1hK-YHzA- .mNU4nhHun4w- :is(input, button):focus-visible {
+    outline: 1px solid var(--gs-lime);
+    outline-offset: 1px;
+}
+
+.zc6E7zYwMVQ- {
+    background: var(--gs-panel) !important;
+}
+
+body.r0DFA3TwTH8-,
+body.Mp6FkxWGdWs-,
+body.events_hub [data-featuretarget="event-calendar"],
+body.rewards #points_shop_root {
+    --color-greyneutral-1: var(--gs-page);
+    --color-greyneutral-2: var(--gs-page);
+    --color-greyneutral-3: var(--gs-inset);
+    --color-greyneutral-4: var(--gs-hover);
+    --color-greyneutral-5: var(--gs-panel);
+    --color-greyneutral-6: var(--gs-panel);
+    --color-greyneutral-7: var(--gs-header);
+    --color-greyneutral-8: var(--gs-edge);
+    --color-greyneutral-11: var(--gs-muted);
+    --color-greyneutral-12: var(--gs-text);
+}
+
+body:has(.SteamChartsShell) :is(.WmPj-p5wegE-, .-IN79XL9SlI-),
+.SteamChartsShell :is(.NBN-f1mBrso-, .tynMzW2BivY-, .CYLNhM6Qimg-, .RSXs4rVtOK8-),
+body.r0DFA3TwTH8- :is(.jGMVnjZbmZM-, .gMSE2-iwQoo-, ._7D1AcRINFFE-, .m-U1DKR49wc-, .HvXGWTW3joE-, .Cslwj1XxjWg-, .K8AystJ0Tg4-) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line);
+}
+
+body:has(.SteamChartsShell) .-IN79XL9SlI- .yY5kIMMmcbU-,
+.SteamChartsShell ._4IVE0bUT9m8-,
+body.r0DFA3TwTH8- ._1NBbE2OfC-4- .Bp-h0y9U-0g- {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+}
+
+body:has(.SteamChartsShell) .-IN79XL9SlI- .yY5kIMMmcbU- {
+    box-shadow: inset 2px 0 var(--gs-lime);
+}
+
+body:has(.SteamChartsShell) .-IN79XL9SlI- .Tn4B4CyfYls- a:is(:hover, :focus-visible) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+.SteamChartsShell .recharts-bar-rectangle :is(path, rect) {
+    fill: var(--gs-lime);
+}
+
+.SteamChartsShell .recharts-cartesian-grid line {
+    stroke: var(--gs-edge);
+}
+
+/* Community notifications use a separate React view below the profile header. */
+.SFLe-bGViYY- {
+    background: color-mix(in srgb, var(--gs-notice) 22%, var(--gs-panel)) !important;
+    border: 1px solid var(--gs-notice-border);
+    border-radius: 3px;
+    color: var(--gs-text) !important;
+}
+
+.SFLe-bGViYY- .R-gghTDpxUc- {
+    color: var(--gs-muted) !important;
+}
+
+:is(.BsqF--ht2TU-, .VmFWf-nBpKU-) {
+    background: var(--gs-panel) !important;
+}
+
+.ymmfeQlsoo4- {
+    background: var(--gs-notice) !important;
+    border-bottom: 1px solid var(--gs-notice-border);
+    color: var(--gs-notice-text) !important;
+}
+
+._3zaZGH4YdHc- {
+    background: var(--gs-notice);
+    border: 1px solid var(--gs-notice-border);
+    border-radius: 2px;
+    color: var(--gs-notice-text) !important;
+    padding: 2px 5px;
+}
+
+/* News Hub side navigation and article cards. */
+body.events_hub :is(.QiZCPwhEAvE-, .yDJ1-6CIoOA-, .xE9Dp6pmE08-) {
+    background-color: var(--gs-page) !important;
+}
+
+body.events_hub .xE9Dp6pmE08-.SqY7DmeCIqo- {
+    background-color: var(--gs-inset) !important;
+}
+
+body.events_hub :is(._1-sUXu7fTvU-, .FR7ZKI-8vps-, ._0sA1Zp8H8XE-, .JTFHmASEfjQ- .bOEXfqM27eQ-) {
+    background: var(--gs-panel) !important;
+    border-radius: 2px;
+}
+
+body.events_hub .LJ2a4Je-OMo- input {
+    background-color: var(--gs-inset) !important;
+    color: var(--gs-text) !important;
+}
+
+body.events_hub .R57iwKqlC-4- .aNHqqAqPfAg- {
+    background: var(--gs-header) !important;
+}
+
+body.events_hub .R57iwKqlC-4- .aNHqqAqPfAg-:hover {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+body.events_hub :is(.dMXRMeBnIbQ-, .R57iwKqlC-4-, .EventSectionTitle) {
+    color: var(--gs-text) !important;
+    font-family: var(--gs-font);
+}
+
+body.events_hub .FR7ZKI-8vps- ._0sA1Zp8H8XE-.-lh-rCi0CMA- {
+    background: var(--gs-selected) !important;
+    border-inline-end-color: var(--gs-lime) !important;
+}
+
+body.events_hub .FR7ZKI-8vps- ._0sA1Zp8H8XE-.-lh-rCi0CMA- :is(._9SxOFYZ-a9I-, .LURVMdGd1ko-) {
+    color: var(--gs-lime) !important;
+}
+
+body.events_hub .JTFHmASEfjQ- .bOEXfqM27eQ-:hover {
+    background: var(--gs-header) !important;
+}
+
+/* Points Shop and Discovery Queue. Product artwork is rendered by Steam. */
+#points_shop_root {
+    --standard-root-background: var(--gs-page);
+}
+
+#points_shop_root :is(.d7He2hxHNDQ-, ._4rBjXxLytiE-, .L9AiucEgqE0-, .s9COg8j-tqc-, .AqGaS--D2n0-, .D8D5fq7YDxI-, .LJkqBse2ao8-),
+[data-featuretarget="discovery-queue-home"] :is(.dycaOmod9zw-, .T7waTVmQ-5w-) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text) !important;
+}
+
+#points_shop_root .d7He2hxHNDQ- a:is(:hover, :focus-visible, [aria-current="page"]) {
+    color: var(--gs-lime) !important;
+}
+
+#points_shop_root :is(.yxbPpSfTX2w-, ._412b5kWi3yQ-, .dvvggF7L08Y-, .yEbVhDS-mQE-),
+[data-featuretarget="discovery-queue-home"] .rmgCh57vTjU- {
+    background: var(--gs-lime) !important;
+    color: var(--gs-ink) !important;
+}
+
+#points_shop_root :is(.yxbPpSfTX2w-, ._412b5kWi3yQ-, .dvvggF7L08Y-, .yEbVhDS-mQE-):is(:hover, :focus-visible),
+[data-featuretarget="discovery-queue-home"] .rmgCh57vTjU-:is(:hover, :focus-visible) {
+    box-shadow: inset 0 0 0 1px var(--gs-ink);
+}
+
+/* Shared controls in the modern Community and Store layouts. */
+:is(body.Mp6FkxWGdWs-, body.r0DFA3TwTH8-) {
+    background: var(--gs-page) !important;
+    color: var(--gs-text);
+    accent-color: var(--gs-lime);
+    scrollbar-color: var(--gs-edge) var(--gs-page);
+    --color-text-body-title: var(--gs-text);
+    --color-text-body-subtitle: var(--gs-muted);
+    --color-text-body-description: var(--gs-text);
+    --color-text-body-note: var(--gs-muted);
+}
+
+:is(body.Mp6FkxWGdWs-, body.r0DFA3TwTH8-) [data-accent-color="blue"] {
+    --color-accent-3: var(--gs-selected);
+    --color-accent-4: var(--gs-selected);
+    --color-accent-7: var(--gs-edge);
+    --color-accent-8: var(--gs-lime);
+    --color-accent-9: var(--gs-lime);
+    --color-accent-10: color-mix(in srgb, var(--gs-lime) 83%, white);
+    --color-accent-11: var(--gs-lime);
+}
+
+body.Mp6FkxWGdWs- :is(input[type="text"], input[type="search"], input[role="combobox"], select),
+.cE9cj0nbqpY- :is(input[type="text"], select) {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+}
+
+:is(body.Mp6FkxWGdWs-, .cE9cj0nbqpY-) :is(a, button, input, select, [role="button"]):focus-visible {
+    outline: 2px solid var(--gs-lime);
+    outline-offset: -2px;
+}
+
+/* Market home, search and legacy listings. */
+.YhgFcZPycbw- {
+    background: var(--gs-page) !important;
+}
+
+/* These layers are decoration behind the Market header and item grids. */
+.YhgFcZPycbw- :is(.vPhrHDFfH0U-, .ZIwL9PunOoE-, .TL-9H7COXIE-, .M2t5cVjg3t0-) {
+    display: none;
+}
+
+.YhgFcZPycbw- .t-LlQicBZjE- {
+    background-color: var(--gs-inset);
+}
+
+.YhgFcZPycbw- .t-LlQicBZjE-::after {
+    background: var(--gs-lime);
+    animation: none;
+}
+
+.YhgFcZPycbw- :is(.MCrEfjh4wsk-, .FNhAUA3fabk-) {
+    background: var(--gs-page) !important;
+}
+
+.YhgFcZPycbw- .oezn6J72GJQ- {
+    background: var(--gs-header) !important;
+    box-shadow: inset 0 -1px var(--gs-lime);
+}
+
+.YhgFcZPycbw- .oezn6J72GJQ-::before {
+    background: var(--gs-header);
+}
+
+.YhgFcZPycbw- .oezn6J72GJQ-::after {
+    background: none;
+}
+
+.YhgFcZPycbw- :is(.ekE5QEU9qis-, .bg2aWTDQjjE-, .khl85WpotP8-) {
+    background: var(--gs-panel) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-line);
+    color: var(--gs-text) !important;
+}
+
+.YhgFcZPycbw- .khl85WpotP8-:is(:hover, :focus-visible) {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+:is(.market_listing_row, .market_commodity_orders_header, .market_listing_iteminfo, .market_dialog_contents) {
+    background-color: var(--gs-panel) !important;
+    border-color: var(--gs-line) !important;
+}
+
+.market_listing_row_link:hover .market_listing_row {
+    background-color: var(--gs-header) !important;
+    border-color: var(--gs-lime) !important;
+}
+
+/* Workshop directory and game-specific browsing. */
+body:has(#BG_top_workshop) {
+    background: var(--gs-page) !important;
+}
+
+:is(.browseApps, .workshop_apps_ctn, .workshopAppsRow, .workshopAppsSort, .wHzCuUaejBg-) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line) !important;
+}
+
+.browseApps {
+    box-shadow: inset 0 0 0 1px var(--gs-line) !important;
+}
+
+.browseApps .browseAppsTitleContainer {
+    background: var(--gs-header) !important;
+    border-bottom: 1px solid var(--gs-lime);
+}
+
+.browseApps .searchApps {
+    background: var(--gs-inset) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-edge);
+}
+
+.browseApps .searchAppImage {
+    filter: grayscale(1);
+}
+
+.workshopAppsSort .browseOption.selected,
+.workshopAppsSort .browseOption.notSelected:hover {
+    background: var(--gs-selected) !important;
+    color: var(--gs-lime) !important;
+}
+
+.workshopAppsSort .browseOption.selected .rightbox_list_selection_background {
+    background: transparent !important;
+}
+
+.workshopAppsSort .browseOption:is(.selected, :hover, :focus-visible) .rightbox_list_option_content a {
+    color: var(--gs-lime) !important;
+}
+
+.workshopAppsRow :is(.appCover, .appCoverHover) {
+    background: var(--gs-panel) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-line);
+}
+
+body:has(#BG_top_workshop) :is(#announcementsBlock .detailBox, .rightSectionHolder) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line);
+}
+
+body:has(#BG_top_workshop) .mainSectionHeader {
+    background: var(--gs-header);
+    box-shadow: inset 0 -1px var(--gs-lime);
+    padding-inline: 8px;
+}
+
+#BG_top_workshop {
+    background-color: var(--gs-panel) !important;
+}
+
+:is(#BG_top_workshop, body:has(.workshop_apps_ctn)) .sectionTab:is(.active, :hover),
+body.Mp6FkxWGdWs- .UzmBdjUEGaQ-.Ldik1p0iuKE-,
+.XjBGa3VUFr8- .xGjiYBznm-U-.GL-WxjUbwGc- {
+    border-bottom-color: var(--gs-lime) !important;
+    color: var(--gs-lime) !important;
+}
+
+body:has(.workshop_apps_ctn) .workshopSearchText {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+}
+
+/* Community media feeds and Workshop item controls retain Valve's media elements. */
+.apphub_Cards :is(.apphub_Card, .apphub_CardContentMain),
+body:has(.workshop_item_header) :is(.rightDetailsBlock, .workshopItemControlCtn, .workshopItemRatings, .share_ctn) {
+    background-color: var(--gs-panel) !important;
+    border-color: var(--gs-line) !important;
+}
+
+.apphub_Cards .apphub_Card:hover {
+    box-shadow: inset 0 0 0 1px var(--gs-edge);
+}
+
+.apphub_ProgressBarBG {
+    background: var(--gs-inset) !important;
+}
+
+.apphub_ProgressBar {
+    background: var(--gs-lime) !important;
+}
+
+/* Cart totals and payment entry, including the narrow sticky summary. */
+.cE9cj0nbqpY- .X7xBVzjXbzw- {
+    background: var(--gs-header);
+    border-bottom: 1px solid var(--gs-lime);
+    color: var(--gs-text);
+    padding: 8px 12px;
+}
+
+.cE9cj0nbqpY- :is(.oQEHUcBaGvk-, .i1XZFikuzME-, .nfxC9n3FRVE-, .NKiRqw1jQHg-),
+body:has(.cE9cj0nbqpY-) .NKiRqw1jQHg- .i1XZFikuzME- {
+    background: var(--gs-panel) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-line);
+    color: var(--gs-text);
+}
+
+:is(.cE9cj0nbqpY-, .NKiRqw1jQHg-) .bJV2ai-gAcA- button:not(:disabled, [aria-disabled="true"]) {
+    background: var(--gs-lime) !important;
+    color: var(--gs-ink) !important;
+}
+
+:is(.cE9cj0nbqpY-, .NKiRqw1jQHg-) .bJV2ai-gAcA- button:not(:disabled, [aria-disabled="true"]):hover {
+    background: color-mix(in srgb, var(--gs-lime) 85%, white) !important;
+}
+
+/* Legacy error panels and the Market account eligibility notice. */
+:is(.market_eligibility_warning, .market_eligibility_status_warning, .workshop_paymentinfo_validation_error,
+    .forum_topic_reported_notice, .error_notice, .error_box, #error_box, #checkout_error),
+:is(body:has(#global_header), body.Mp6FkxWGdWs-, body.r0DFA3TwTH8-) [role="alert"][data-tone="error"],
+.YhgFcZPycbw- .ekE5QEU9qis-:has(ul),
+.YhgFcZPycbw- .ekE5QEU9qis-:is([data-dull-color="red"], [data-accent-color="red"], [role="alert"]) {
+    background: var(--gs-notice) !important;
+    border: 1px solid var(--gs-notice-border) !important;
+    color: var(--gs-notice-text) !important;
+}
+
+:is(.market_eligibility_warning, .market_eligibility_status_warning, .workshop_paymentinfo_validation_error,
+    .forum_topic_reported_notice, .error_notice, .error_box, #error_box, #checkout_error) a,
+.YhgFcZPycbw- .ekE5QEU9qis-:has(ul) :is(a, li, p, strong, span) {
+    color: var(--gs-notice-text) !important;
+}
+
+:is(body:has(#global_header), body.Mp6FkxWGdWs-, body.r0DFA3TwTH8-)
+    :is(.error_msg, .error_text, .error_message, #error_display) {
+    color: var(--gs-notice-ink) !important;
+}
+
+:is(body:has(#global_header), body.Mp6FkxWGdWs-, body.r0DFA3TwTH8-)
+    :is(input, textarea, select)[aria-invalid="true"] {
+    border-color: var(--gs-notice-border) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-notice-border);
+}
+
+/* Steam web sign-in and the dedicated checkout shell. */
+#checkout_header,
+#checkout_pipeline,
+:is(.NSMngOwEBfQ-, .login_featuretarget_ctn) {
+    background: var(--gs-panel) !important;
+    color: var(--gs-text);
+}
+
+#checkout_pipeline :is(.cart_tab_on, .cart_tab_off),
+.NSMngOwEBfQ- .i9ESgFTOLtY- {
+    background: var(--gs-header) !important;
+    color: var(--gs-text) !important;
+}
+
+#checkout_pipeline .cart_tab_on,
+.NSMngOwEBfQ- .i9ESgFTOLtY- {
+    box-shadow: inset 0 -1px var(--gs-lime);
+}
+
+:is(.NSMngOwEBfQ-, .login_featuretarget_ctn) :is(input[type="text"], input[type="password"], input[type="email"]) {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+}
+
+.NSMngOwEBfQ- .fHPoOMHRbSo- {
+    color: var(--gs-text) !important;
+}
+
+.NSMngOwEBfQ- .UojP6V10qwQ-:not(:disabled) {
+    background: var(--gs-lime) !important;
+    color: var(--gs-ink) !important;
+}
+
+/* Vanilla Community search, including older Friends and group search layouts. */
+:is(.search_results_container, .search_row, .search_filter, #searchArea, #searchArea2, #friendSearchBox) {
+    background: var(--gs-panel) !important;
+    border-color: var(--gs-line) !important;
+}
+
+:is(.search_results_container, .search_results) .search_row:hover {
+    background: var(--gs-header) !important;
+}
+
+.search_text_box :is(input[type="text"], input[type="search"]) {
+    background: var(--gs-inset) !important;
+    border-color: var(--gs-edge) !important;
+    color: var(--gs-text) !important;
+}
