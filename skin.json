@@ -2,7 +2,7 @@
   "name": "GameSense Forum",
   "author": "GameSense Forum theme contributors",
   "description": "A compact, forum-inspired dark theme for the Steam desktop client.",
-  "version": "1.7.4",
+  "version": "1.7.5",
   "Steam-WebKit": "webkit.css",
   "Patches": [
     {
@@ -12,6 +12,10 @@
     {
       "MatchRegexString": ".*",
       "TargetCss": "client.css"
+    },
+    {
+      "MatchRegexString": "^notificationtoasts(?:_|$)|^SP Overlay|^Steam(?: Big Picture Mode)?$|(?:^|\\s)(?:DesktopToastContainer|zXrpABNQHpWKgSzqnGlL)(?:\\s|$)",
+      "TargetCss": "toasts.css"
     },
     {
       "MatchRegexString": "^Steam Big Picture Mode$|^(MainMenu|QuickAccess)_",

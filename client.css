@@ -1442,7 +1442,7 @@ body.DesktopUI,
     color: var(--gs-lime) !important;
 }
 
-/* Notification cards are shared by the bell, Big Picture, desktop, and the overlay. */
+/* Notification cards in the bell menu and the notification list. */
 :is(._2yhmcyeUOyM8lt__Skbk9O, ._30fVm4Rsel-4nUKEiPJgz9, ._1lqXpJpRlYvyM2fBx6beHd, ._1hFrV3_0BponiGRcGE_jg3)
     :is(._3-H47wPl1Ng3lh7xGZOPIg, ._2h6KD6p6y4vIgO2Toxx-_K, ._1k275cE1gk-jpZE5r-37zl, ._5HZT7qE6px0VNOBQ7q6Nz) {
     background: color-mix(in srgb, var(--gs-notice) 30%, var(--gs-panel)) !important;
@@ -1450,9 +1450,7 @@ body.DesktopUI,
     border-color: var(--gs-notice-border) !important;
 }
 
-:is(._1YAQHDHv4hsPaauccvAFtn, ._1B1XTNsfuwOaDPAkkr8M42, ._2kLHZTRgRl0POZfXPcfxks, ._1X5wHQgKhsyFOBfnka56DP),
-:is(.zXrpABNQHpWKgSzqnGlL, ._3YTh805w3-xgPkHE_22XcA)
-    :is(._3-H47wPl1Ng3lh7xGZOPIg, ._2h6KD6p6y4vIgO2Toxx-_K, ._1k275cE1gk-jpZE5r-37zl, ._5HZT7qE6px0VNOBQ7q6Nz) {
+:is(._1YAQHDHv4hsPaauccvAFtn, ._1B1XTNsfuwOaDPAkkr8M42, ._2kLHZTRgRl0POZfXPcfxks, ._1X5wHQgKhsyFOBfnka56DP) {
     background: var(--gs-notice) !important;
     color: var(--gs-notice-text) !important;
     box-shadow: inset 0 0 0 1px var(--gs-notice-border);

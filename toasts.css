@@ -1,0 +1,54 @@
+@import url("./palette.css");
+
+/* Steam uses the desktop toast shell for desktop and some in-game notifications. */
+body:is(.DesktopToastContainer, .zXrpABNQHpWKgSzqnGlL),
+body:is(.DesktopToastContainer, .zXrpABNQHpWKgSzqnGlL) #popup_target {
+    background: transparent !important;
+}
+
+:is(.DesktopToastPopup, ._1OOQPJx0nCNP9ME9toCmV7) {
+    background: var(--gs-notice) !important;
+    color: var(--gs-notice-text) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-notice-border);
+}
+
+:is(.DesktopToastPopup, ._1OOQPJx0nCNP9ME9toCmV7)::before {
+    background: linear-gradient(135deg, transparent, var(--gs-notice-border)) !important;
+}
+
+:is(.DesktopToastPopup, ._1OOQPJx0nCNP9ME9toCmV7) :is(.DesktopToastBackground, ._3RkGkNRNheAkoRA3migph5),
+:is(.DesktopToastPopup, ._1OOQPJx0nCNP9ME9toCmV7):hover :is(.DesktopToastBackground, ._3RkGkNRNheAkoRA3migph5) {
+    color: var(--gs-notice-ink) !important;
+}
+
+/* The gamepad overlay animates the card inside a transparent positioning container. */
+:is(.GamepadToastPopup, ._3YTh805w3-xgPkHE_22XcA) > *,
+:is(.GamepadToastPopup, ._3YTh805w3-xgPkHE_22XcA)
+    :is(.StandardTemplate, ._3-H47wPl1Ng3lh7xGZOPIg, ._2h6KD6p6y4vIgO2Toxx-_K,
+         ._1k275cE1gk-jpZE5r-37zl, ._5HZT7qE6px0VNOBQ7q6Nz) {
+    background: var(--gs-notice) !important;
+    color: var(--gs-notice-text) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-notice-border);
+}
+
+:is(.DesktopToastPopup, ._1OOQPJx0nCNP9ME9toCmV7, .GamepadToastPopup, ._3YTh805w3-xgPkHE_22XcA)
+    :is(.StandardNotificationDescription, ._3fUrGm-WHq3qxIpSqRZDgc,
+         ._26v9mHAi56x63OwY-jxett, .Wh50moO-nKvfE3l4Buav, .zB56AM55vMjPKSZPL0A24) {
+    color: var(--gs-notice-text) !important;
+}
+
+:is(.DesktopToastPopup, ._1OOQPJx0nCNP9ME9toCmV7, .GamepadToastPopup, ._3YTh805w3-xgPkHE_22XcA)
+    :is(.StandardNotificationSubText, ._2yUEtF_eCucoxdu85zlOCp, ._3hEeummFKRey8l5VXxZwxz,
+         ._2T5BxMT87QHfYWXDHFzpT1, .EVwRp-YAbTHPb2cfgH-Mu,
+         ._18PwvOcpWfW3M8j2-bEPPJ, ._2MGSmn9lIFnmLVIX49POSx, ._2x6qMHeQndH78e6sL2XHk_, ._3qzN6IWtviRjB1kzFOzHMF,
+         ._2F0wqsu2mqsHxBSJcu1sPJ, ._2auM-VHPU-KKomAWyuWrSV, ._1piyUE09t3QXktcD3FrCwJ, .opgc6NZ8PywRs05bi__E7) {
+    color: var(--gs-notice-ink) !important;
+    fill: currentColor;
+}
+
+:is(.DesktopToastPopup, ._1OOQPJx0nCNP9ME9toCmV7, .GamepadToastPopup, ._3YTh805w3-xgPkHE_22XcA)
+    :is(._2zZKXEnYcEZsL5OGHzkKv2, .CRYjulQaQOjokS7b_8cOH,
+         .sdjVIgKSOKqyi7O2VDy70, .Mw9um1iqqk5o-lFCRUwbG) {
+    background-color: var(--gs-notice-border) !important;
+    color: var(--gs-notice-text) !important;
+}
